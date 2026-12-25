@@ -25,8 +25,8 @@
 
 | STT | Hạng mục công việc | Tài nguyên / Tệp liên quan | Thời lượng | Trạng thái |
 | :---: | :--- | :--- | :---: | :---: |
-| 1 | Cập nhật hàm ghi giao dịch bổ sung kiểm tra dữ liệu đầu vào (API Validation) cho `POST /transactions` và ghi log phục vụ giám sát | `src/week3/ledger_record_transaction_w3`, API Gateway `atwtwuc0w5`, DynamoDB `NonProfitTransactions` | 2.0 giờ | Hoàn thành |
-| 2 | Viết, triển khai hàm Lambda tạo snapshot mã băm định kỳ và cấu hình Amazon EventBridge trigger tự động xuất JSON lên S3 (`snapshots/`) | `src/week3/ledger_create_snapshot.py`, KMS `nonprofit-ledger-key`, S3 `nonprofit-ledger-receipts-24110062-2026` | 2.5 giờ | Hoàn thành |
+| 1 | triển khai hàm ghi giao dịch bổ sung kiểm tra dữ liệu đầu vào (API Validation) cho `POST /transactions` , API Gateway `atwtwuc0w5`, DynamoDB `NonProfitTransactions` | 2.0 giờ | Hoàn thành |
+| 2 | triển khai hàm Lambda tạo snapshot mã băm định kỳ và cấu hình Amazon EventBridge trigger tự động xuất JSON lên S3 (`snapshots/`), KMS `nonprofit-ledger-key`, S3 `nonprofit-ledger-receipts-24110062-2026` | 2.5 giờ | Hoàn thành |
 | 3 | Thiết lập giám sát Amazon CloudWatch Logs cho cả 3 hàm Lambda (record, verify, snapshot) và cấu hình Amazon CloudWatch Alarm cảnh báo lỗi/sự kiện | CloudWatch Logs, CloudWatch Alarm (`us-east-1`, `LabRole`) | 2.0 giờ | Hoàn thành |
 | 4 | Thực hiện kiểm thử validation API, trigger EventBridge, lưu snapshot S3, kiểm tra log/alarm; chụp và đẩy 7 ảnh minh chứng lên GitHub | `docs/evidence/week3/*.png` (commit `3799653`) | 2.0 giờ | Hoàn thành |
 
@@ -34,8 +34,8 @@
 
 | STT | Hạng mục công việc | Tài nguyên / Tệp liên quan | Thời lượng | Trạng thái |
 | :---: | :--- | :--- | :---: | :---: |
-| 1 | Rà soát yêu cầu Tuần 3 theo đề cương (tích hợp, bảo mật, giám sát CloudWatch, tự động hóa/IaC) và chốt phạm vi giữ nguyên giới hạn Learner Lab (`Pvoclabs2`) | Kế hoạch 4 tuần, tài liệu dự án | 1.5 giờ | Hoàn thành |
-| 2 | Rà soát mã nguồn Python trong `src/week3/`, kiểm tra sự nhất quán với KMS Key ID thật (`f8dbcc85-14e7-4aa1-a61a-a6cc3e16c891`) và cấu trúc thư mục repo | `src/week3/ledger_create_snapshot.py`, `src/week3/ledger_record_transaction_w3` | 2.5 giờ | Hoàn thành |
+| 1 | Rà soát yêu cầu Tuần 3 theo đề cương (tích hợp, bảo mật, giám sát CloudWatch, tự động hóa/IaC) và chốt phạm vi giữ nguyên giới hạn Learner Lab (`Pvoclabs2`) | Kế hoạch tuần 3, tài liệu dự án | 1.5 giờ | Hoàn thành |
+| 2 | Viết và cập nhật hàm ghi giao dịch bổ sung kiểm tra dữ liệu đầu vào (API Validation) cho `POST /transactions` và ghi log phục vụ giám sát | `src/week3/ledger_record_transaction_w3.py`, `src/week3/ledger_create_snapshot.py`  | 2.0 giờ | Hoàn thành | | 2.5 giờ | Hoàn thành |
 | 3 | Đối chiếu danh mục 7 ảnh minh chứng Tuần 3, kiểm tra đường dẫn GitHub và các lưu ý truy cập endpoint API Gateway | `docs/evidence/week3/`, `docs/` | 2.0 giờ | Hoàn thành |
 | 4 | Tổng hợp, biên tập báo cáo tiến độ Tuần 3, lập `docs/worklog_week3.md` và chuẩn bị mục khai báo công cụ AI | `docs/worklog_week3.md`, báo cáo Tuần 3 | 2.5 giờ | Hoàn thành |
 
