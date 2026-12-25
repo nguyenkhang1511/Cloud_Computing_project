@@ -55,7 +55,7 @@
 
 - **Mã nguồn (`src/week3/`):**
   - https://github.com/nguyenkhang1511/Cloud_Computing_project/blob/main/src/week3/ledger_create_snapshot.py
-  - https://github.com/nguyenkhang1511/Cloud_Computing_project/blob/main/src/week3/ledger_record_transaction_w3
+  - https://github.com/nguyenkhang1511/Cloud_Computing_project/blob/main/src/week3/ledger_record_transaction_W3.py 
 - **Ảnh minh chứng (`docs/evidence/week3/`, commit `3799653` của `Tinnguyen1508`):**
   - `api_validation_test.png` — Kiểm thử kiểm tra dữ liệu đầu vào API (`POST /transactions`)
   - `eventbridge_trigger.png` — Cấu hình trigger Amazon EventBridge
@@ -65,15 +65,11 @@
   - `cloudwatch_snapshot_logs.png` — CloudWatch Logs của hàm tạo snapshot
   - `cloudwatch_alarm.png` — Cảnh báo Amazon CloudWatch Alarm
 - **Link thư mục & commit:**
-  - Thư mục mã nguồn Tuần 3: https://github.com/nguyenkhang1511/Cloud_Computing_project/tree/main/src/week3
-  - Thư mục minh chứng Tuần 3: https://github.com/nguyenkhang1511/Cloud_Computing_project/tree/main/docs/evidence/week3
-  - Commit tải minh chứng (`3799653`): https://github.com/nguyenkhang1511/Cloud_Computing_project/commit/3799653
-
+  - Thư mục mã nguồn Tuần 3: https://github.com/nguyenkhang1511/Cloud_Computing_project/tree/main/src/week3 
+  - Thư mục minh chứng Tuần 3: https://github.com/nguyenkhang1511/Cloud_Computing_project/tree/main/docs/evidence/week3 
 ---
 
 ## 5. Vấn đề tồn đọng và kế hoạch Tuần 4
-
-- Đổi tên tệp `src/week3/ledger_record_transaction_w3` thành `ledger_record_transaction_w3.py` và cập nhật lại đường dẫn trong báo cáo.
 - Bổ sung `docs/evidence/week3/README.md` mô tả ngắn từng ảnh và hoàn thiện các tệp IaC trong thư mục `infra/`.
 - Triển khai kiểm thử tổng thể, hoàn thiện giao diện tra cứu công khai (nếu cần), tối ưu chi phí, dọn dẹp tài nguyên sau khi thu thập đủ minh chứng cuối kỳ, viết báo cáo tổng kết và quay video demo (≤ 10 phút).
 
